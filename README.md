@@ -1,7 +1,7 @@
 # Customer Shopping Behaviour Analysis
 
 An end-to-end data analysis project on 3,900 customer purchase records
-from a fashion and accessories retailer — covering data cleaning in **Python**,
+from a fashion and accessories retailer, covering data cleaning in **Python**,
 SQL analysis in **PostgreSQL**, and an interactive **Power BI** dashboard.
 
 ![Dashboard Overview](images/dashboard_overview.png)
@@ -10,14 +10,14 @@ SQL analysis in **PostgreSQL**, and an interactive **Power BI** dashboard.
 
 ## The Business Problem
 
-Management wanted to know which factors — discounts, subscriptions, reviews,
-seasons, or payment preferences — actually drive customer spending and repeat
+Management wanted to know which factors (discounts, subscriptions, reviews,
+seasons, or payment preferences) actually drive customer spending and repeat
 purchases, so they could optimise marketing and product strategy.
 
 ## The Dataset
 
 - **3,900 customer records**, 18 fields, one row per customer
-- **USD 233,081** total revenue · **USD 59.76** average purchase
+- **USD 233,081** total revenue, **USD 59.76** average purchase
 - **3.75 / 5** average review rating
 - Fields: age, gender, item, category, purchase amount, location, size,
   colour, season, review rating, subscription, shipping, discount, previous
